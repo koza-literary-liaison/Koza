@@ -80,3 +80,80 @@
     display: none;
   }
 }
+
+
+/* KOZA CHRISTMAS HERO GARLAND */
+
+.koza-christmas-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.koza-hero-garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  z-index: 5;
+  pointer-events: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+.koza-hero-garland::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -2%;
+  width: 104%;
+  height: 38px;
+  border-bottom: 4px solid #17452e;
+  border-radius: 0 0 50% 50%;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+}
+
+.garland-ornament {
+  position: relative;
+  z-index: 1;
+  width: 17px;
+  height: 21px;
+  margin-top: 25px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px currentColor;
+  animation: koza-bauble-sway 3s ease-in-out infinite alternate;
+}
+
+.ornament-gold {
+  background: radial-gradient(circle at 30% 25%, #fff0b0, #d9a94f 55%, #92631f);
+  color: #d9a94f;
+}
+
+.ornament-red {
+  background: radial-gradient(circle at 30% 25%, #ffb5a9, #a9232d 55%, #59151d);
+  color: #a9232d;
+}
+
+@keyframes koza-bauble-sway {
+  from { transform: rotate(-8deg) translateY(0); }
+  to { transform: rotate(8deg) translateY(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garland-ornament {
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .koza-hero-garland {
+    height: 55px;
+  }
+
+  .garland-ornament {
+    width: 12px;
+    height: 15px;
+  }
+}
