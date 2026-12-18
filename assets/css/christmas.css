@@ -1,0 +1,32 @@
+
+/* KOZA LITERARY LIAISON — CHRISTMAS THEME */
+
+:root {
+  --koza-xmas-green: #123b2d;
+  --koza-xmas-burgundy: #792b35;
+  --koza-xmas-gold: #d9a94f;
+  --koza-xmas-ivory: #f6f0e6;
+}
+
+/* Festive seasonal accents */
+.eyebrow {
+  text-decoration-color: var(--koza-xmas-gold);
+}
+
+/* Golden festive particles */
+#koza-christmas-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0.65;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  #koza-christmas-canvas {
+    display: none;
+  }
+}
